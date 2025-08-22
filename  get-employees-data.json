@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Get Employees with Data",
+    "expectedStatus": 200,
+    "expectedHasData": "true"
+  },
+  {
+    "name": "Get Employees Empty List",
+    "expectedStatus": 200,
+    "expectedHasData": "false"
+  }
+]

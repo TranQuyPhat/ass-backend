@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Get Employee Success",
+    "employeeId": "{{createdEmployeeId}}",
+    "expectedStatus": 200
+  },
+  {
+    "name": "Get Employee Not Found",
+    "employeeId": "999",
+    "expectedStatus": 404
+  }
+]

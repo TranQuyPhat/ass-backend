@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Valid Employee",
+    "requestData": "{\"fullName\":\"Nguyễn Văn Annnnnn\",\"email\":\"nguyen.van.aaaavvvv@example.com\",\"dateOfBirth\":\"1990-01-15\",\"gender\":\"MALE\",\"phoneNumber\":\"0123456789\",\"active\":true,\"password\":\"123456\"}",
+    "expectedStatus": 201
+  },
+  {
+    "name": "Duplicate Email",
+    "requestData": "{\"fullName\":\"Trần Thị Bình\",\"email\":\"nguyen.van.an@example.com\",\"dateOfBirth\":\"1985-05-20\",\"gender\":\"FEMALE\",\"phoneNumber\":\"0987654321\",\"active\":true,\"password\":\"password123\"}",
+    "expectedStatus": 409
+  },
+  {
+    "name": "Short Name",
+    "requestData": "{\"fullName\":\"An\",\"email\":\"short.name@example.com\",\"dateOfBirth\":\"1990-01-15\",\"gender\":\"MALE\",\"phoneNumber\":\"0123456789\",\"active\":true,\"password\":\"123456\"}",
+    "expectedStatus": 400
+  },
+  {
+    "name": "Invalid Email",
+    "requestData": "{\"fullName\":\"Nguyễn Văn Bình\",\"email\":\"invalid-email\",\"dateOfBirth\":\"1990-01-15\",\"gender\":\"MALE\",\"phoneNumber\":\"0123456789\",\"active\":true,\"password\":\"123456\"}",
+    "expectedStatus": 400
+  },
+  {
+    "name": "Invalid Phone Number",
+    "requestData": "{\"fullName\":\"Nguyễn Văn Cường\",\"email\":\"nguyen.van.cuong@example.com\",\"dateOfBirth\":\"1990-01-15\",\"gender\":\"MALE\",\"phoneNumber\":\"012345678\",\"active\":true,\"password\":\"123456\"}",
+    "expectedStatus": 400
+  },
+  {
+    "name": "Future DOB",
+    "requestData": "{\"fullName\":\"Nguyễn Văn Dũng\",\"email\":\"nguyen.van.dung@example.com\",\"dateOfBirth\":\"2030-01-15\",\"gender\":\"MALE\",\"phoneNumber\":\"0123456789\",\"active\":true,\"password\":\"123456\"}",
+    "expectedStatus": 400
+  }
+]

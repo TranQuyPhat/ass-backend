@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Update Employee Success",
+    "employeeId": "{{createdEmployeeId}}",
+    "requestData": {
+      "fullName": "Nguyễn Văn An Updated",
+      "email": "nguyen.van.an@example.com",
+      "dateOfBirth": "1990-01-15",
+      "gender": "MALE",
+      "phoneNumber": "0987654321",
+      "active": false,
+      "password": "newpassword"
+    },
+    "expectedStatus": 200
+  },
+  {
+    "name": "Update Without Password Change",
+    "employeeId": "{{createdEmployeeId}}",
+    "requestData": {
+      "fullName": "Nguyễn Văn An Updated Again",
+      "email": "nguyen.van.an@example.com",
+      "dateOfBirth": "1990-01-15",
+      "gender": "MALE",
+      "phoneNumber": "0987654321",
+      "active": true,
+      "password": ""
+    },
+    "expectedStatus": 200
+  },
+  {
+    "name": "Update Non-existent Employee",
+    "employeeId": "999",
+    "requestData": {
+      "fullName": "Test User",
+      "email": "test@example.com",
+      "dateOfBirth": "1990-01-15",
+      "gender": "MALE",
+      "phoneNumber": "0123456789",
+      "active": true,
+      "password": "123456"
+    },
+    "expectedStatus": 404
+  },
+  {
+    "name": "Update with Validation Errors",
+    "employeeId": "{{createdEmployeeId}}",
+    "requestData": {
+      "fullName": "AB",
+      "email": "invalid-email",
+      "dateOfBirth": "2030-01-15",
+      "gender": "MALE",
+      "phoneNumber": "123",
+      "active": true,
+      "password": "123456"
+    },
+    "expectedStatus": 400
+  }
+]
